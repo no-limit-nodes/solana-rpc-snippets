@@ -1,4 +1,4 @@
-// Tiny JSON-RPC helper shared by the TypeScript snippets. Node 20+, no dependencies.
+// Tiny JSON-RPC helper shared by the TypeScript snippets. Node 22+, no dependencies.
 export const RPC = process.env.NLN_RPC_URL ?? 'https://api.mainnet-beta.solana.com'
 
 export async function rpc<T>(method: string, params: unknown[] = []): Promise<T> {
